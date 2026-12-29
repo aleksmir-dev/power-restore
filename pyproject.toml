@@ -1,0 +1,8 @@
+[project]
+name = "power-restore"
+version = "1.1.0"
+description = "Утилита Windows Server 2016: включает параметр BIOS/UEFI «включать сервер после пропадания питания» (Power On After Power Loss)"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6",
+]
